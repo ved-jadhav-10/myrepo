@@ -1,4 +1,4 @@
-Student Name : Ved
-Student ID : 059
+Emp Name : Ved
+Emp ID : 059
 Department : IT
-CGPA : 10
+Salary : 1000000
