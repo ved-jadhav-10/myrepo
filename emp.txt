@@ -1,4 +1,4 @@
 Student Name : Ved
 Student ID : 059
-Department : IT
+Department : Finance
 CGPA : 10
